@@ -6,12 +6,12 @@ Sistema desarrollado para analizar y pronosticar la congestión vehicular en rut
 
 | N.º | Nombre completo |
 |:---:|---|
-| 1 | Nombre del integrante 1 |
-| 2 | Nombre del integrante 2 |
-| 3 | Nombre del integrante 3 |
-| 4 | Nombre del integrante 4 |
-| 5 | Nombre del integrante 5 |
-| 6 | Nombre del integrante 6 |
+| 1 | Apaza Mamani Helmer Rudel |
+| 2 | Callisaya Lopez Naeli Daniela |
+| 3 | Chavez Mamani Joel Alexis |
+| 4 | Mamani Arias Karen Belen |
+| 5 | Mamani Quispe Miguel Angel |
+| 6 | Mendoza Paye Cristian Rodrigo |
 
 ## Descripción del proyecto
 
